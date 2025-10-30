@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Curso Técnico em Informática gratuito no IFCE. Ensino federal de qualidade e grande empregabilidade." />
+    <title>Curso Técnico em Informática - IFCE</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- HERO -->
+    <header id="topo">
+        <h1>Curso Técnico em Informática do IFCE</h1>
+        <p>Formação gratuita, ensino federal de excelência e alta empregabilidade no mercado de tecnologia.</p>
+        <a href="#inscricao" class="cta">Inscreva-se Agora – Vagas Abertas</a>
+    </header>
+
+    <!-- MENU / ANCORAS -->
+    <nav class="menu">
+        <a href="#curso">O Curso</a>
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#contato">Contato</a>
+        <a href="#inscricao">Inscrição</a>
+    </nav>
+
+    <!-- SOBRE O CURSO -->
+    <section id="curso">
+        <h2>O Curso</h2>
+        <p>Voltado para estudantes do Ensino Médio e profissionais em busca de qualificação para atuar no setor de tecnologia.</p>
+
+        <ul>
+            <li>Desenvolvimento Web</li>
+            <li>Lógica de Programação</li>
+            <li>Redes de Computadores</li>
+            <li>Cibersegurança</li>
+        </ul>
+
+        <p>Duração: 2 a 3 anos · Modalidade: Integrado/Subsequente · Aulas: Manhã/Tarde/Noite (varia por campus)</p>
+    </section>
+
+    <!-- DIFERENCIAIS -->
+    <section id="diferenciais">
+        <h2>Diferenciais do IFCE</h2>
+        <ul>
+            <li>Laboratórios modernos e infraestrutura completa</li>
+            <li>Professores mestres e doutores</li>
+            <li>Projetos de pesquisa, extensão e inovação</li>
+            <li>Alto índice de empregabilidade</li>
+        </ul>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section id="depoimentos">
+        <h2>Histórias de Sucesso</h2>
+        <blockquote>
+            “O curso abriu portas no mercado de TI e hoje trabalho como desenvolvedor.” — Ex-aluno IFCE
+        </blockquote>
+    </section>
+
+    <!-- FORMULARIO -->
+    <section id="inscricao"
+        <h2>Inscrição e Informações</h2>
+        <a class="cta" href="#" target="_blank">Acessar Edital / Inscrever-se</a>
+
+        <h3>Receber Avisos do Processo Seletivo</h3>
+        <form>
+            <input type="text" placeholder="Nome" required />
+            <input type="email" placeholder="E-mail" required />
+            <input type="text" placeholder="Telefone (opcional)" />
+            <button type="submit">Cadastrar</button>
+        </form>
+    </section>
+
+    <!-- CONTATO -->
+    <footer id="contato">
+        <h2>Contato</h2>
+        <p>E-mail: contato@ifce.edu.br</p>
+        <p>WhatsApp: (xx) xxxx-xxxx</p>
+        <p>Localização:</p>
+        <iframe src="https://www.google.com/maps/embed?..." loading="lazy"></iframe>
+
+        <p>IFCE — Instituto Federal de Educação, Ciência e Tecnologia do Ceará</p>
+    </footer>
+
+</body>
+</html>
